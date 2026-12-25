@@ -30,9 +30,10 @@ We attack systems the way real adversaries do, prove impact with working exploit
 
 ## On GitHub
 
-- [exploit-replays](https://github.com/an3-security/exploit-replays) — Foundry reproductions of real onchain exploits with root-cause write-ups
+- [exploit-replays](https://github.com/an3-security/exploit-replays) — defensive post-mortems of real onchain security incidents covering root causes, fixes, and audit checks, with no exploit code
 - [audit-reports](https://github.com/an3-security/audit-reports) — our published audit reports
 - [security-checklists](https://github.com/an3-security/security-checklists) — the checklists we use on engagements
+- [research](https://github.com/an3-security/research) — AN3's post-quantum cryptography and onchain security research papers
 
 ## Contact
 
